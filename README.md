@@ -7,6 +7,19 @@
 - **Team / Private** の visibility でチーム共有とパーソナルタスクボックスを切り替え
 - ブラウザベース（モバイルでも動作）／自前のサーバーに置くだけで運用できる
 
+## ブラウザでお試し（GitHub Codespaces）
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/yoshimomax/team-task-management-tool/tree/claude/project-management-tool-MplQp?quickstart=1)
+
+1. 上のバッジから Codespace を作成（無料枠で動作、初回 1〜2 分）
+2. `.devcontainer/post-create.sh` が依存インストール、DB 作成、サンプルデータ投入を自動実行
+3. 続けて `npm run dev` がバックグラウンドで起動 → ポート 3000 が転送され、プレビューが自動で開く
+4. ログインは seed 済みアカウント:
+   - `alice@example.com` / `password`
+   - `bob@example.com`   / `password`
+
+> Codespace 内のターミナルで `npm run dev` がすでに走っています。停止したい場合はそのターミナルで `Ctrl-C`。再起動は `npm run dev`。
+
 ## スタック
 
 - Next.js 15 (App Router) + TypeScript
